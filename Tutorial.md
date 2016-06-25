@@ -1,5 +1,3 @@
-# Tutorial
-
 This tutorial will take you through building an Autonym API application from scratch. In these examples, we'll touch on each feature of Autonym by building an API for managing Person objects that are stored in a Postgres database. Needless to say, you'll want to have a recent version of Node/NPM installed as well as Postgres.
 
 In addition, all examples of Autonym use features of ES6 that will require running with [Babel](http://babeljs.io/). This tutorial does include what is needed to get a Babel application running, but we don't cover ES6 features here. We recommend checking out [the ES6 features list by lukehoban](http://git.io/es6features) as a guide for any unfamiliar syntax.
@@ -59,7 +57,7 @@ http.createServer(app).listen(3000, err => {
 });
 ```
 
-This is a bare-bones Express application. If you run this app with `npm start`, if everything goes well, you'll see a `Listening on port 3000` in your stdout. Visiting `http://localhost:3000/` in your browser or favorite REST client (we're fans of [Postman](https://www.getpostman.com/) should yield the JSON `{"message":"Hello world!"}`.
+This is a bare-bones Express application. If you run this app with `npm start`, if everything goes well, you'll see a `Listening on port 3000` in your stdout. Visiting `http://localhost:3000/` in your browser or favorite REST client (we're fans of [Postman](https://www.getpostman.com/)) should yield the JSON `{"message":"Hello world!"}`.
 
 ### `./lib/app.js` (2)
 Let's make a few improvements before we continue: we'll replace the literal `3000` with an environment variable so it can be controlled by the service running our app. We'll replace `throw err;` with a reusable `handleError` function for our application. And we'll register a listener for the `unhandledRejection` event, which will fire if any promises throw exceptions that aren't caught elsewhere in the application (just in case -- Node swallows up unhandled promise rejections, unlike synchronous exceptions, which will crash the application).
