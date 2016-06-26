@@ -4,6 +4,9 @@ Developer-defined models in Autonym extend from the abstract `Model` class, whic
 
 ## Class properties/methods
 
+### `models`
+A static property that is already set by Autonym. It has references to the other models so that you can call methods on other models within this model's functions, e.g. `this.models.Animal.findOne('123').then(...)`.
+
 ### `route`
 A static property called `route` can be used to define the part of the URL path that is the root for CRUD actions against this model. For example:
 
