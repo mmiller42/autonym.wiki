@@ -2,6 +2,8 @@ This tutorial will take you through building an Autonym API application from scr
 
 In addition, all examples of Autonym use features of ES6 that will require running with [Babel](http://babeljs.io/). This tutorial does include what is needed to get a Babel application running, but we don't cover ES6 features here. We recommend checking out [the ES6 features list by lukehoban](http://git.io/es6features) as a guide for any unfamiliar syntax.
 
+Click Example app in the navigation to see the end result.
+
 ## Installation
 Let's start with a totally blank application. Create a new directory, change into it, and `npm init` and follow the wizard to create a new `package.json` in your project.
 
