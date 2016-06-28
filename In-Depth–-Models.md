@@ -23,7 +23,7 @@ If this property is not set, it defaults to "pluralizing" the model's name using
 ### `_init()`
 If the class has a static method named `_init`, it will be called by Autonym when the app is starting up. This function is only called once on the model. A common use case is to establish a connection with a database. If this method returns a promise, then the app will not be considered "ready" until the promise resolves.
 
-### `_create(attribute)`
+### `_create(attributes)`
 If the class has a static method named `_create`, it will be called by Autonym during a POST request to `/:modelRoute` after all validation has passed. It accepts a parameter `attributes`, which is all the attributes to add to the new resource. This object has been filtered by the JSON schema. It has also been passed through the `serialize` function (see `_serialize` in this section).
 
 This method *must* return a promise. If the promise resolves, it must return an object that is the complete representation of the resource, which will be passed to `unserialize` (see `_unserialize` in this section). It can also reject with an error. If the error was client-caused, it should reject with a subclass of `autonym-client-errors.ClientError`.
