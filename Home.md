@@ -1,1 +1,3 @@
-The best way to get started with a new Autonym project is by checking out the Tutorial, which will take you through a complete application, step by step.
+# Documentation moved
+
+The documentation has moved to [https://autonym.io/](https://autonym.io/).
